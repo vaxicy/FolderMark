@@ -9,13 +9,13 @@
 
 Check each subreddit's self-promotion rules before posting.
 
-## Images to attach (in this folder)
-1. promo-marquee-1400x560-cn-en.png
-2. 01-real-folders-cn-en-1280x800.png
-3. 02-real-duplicates-cn-en-1280x800.png
-4. 03-real-smart-cn-en-1280x800.png
-5. 04-real-stats-cn-en-1280x800.png
-6. 05-real-settings-cn-en-1280x800.png
+## Images to attach (in ../store-assets-real-en/)
+1. promo-marquee-1400x560-en.png
+2. 01-real-folders-en-1280x800.png
+3. 02-real-duplicates-en-1280x800.png
+4. 03-real-smart-en-1280x800.png
+5. 04-real-stats-en-1280x800.png
+6. 05-real-settings-en-1280x800.png
 
 ## Title
 I built a free Chrome extension to tame messy bookmark folders — colors, duplicate & broken-link detection, recycle bin, and undo
